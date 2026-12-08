@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OliTrack</string>
+    <string name="title_motor">Pengaturan Motor</string>
+    <string name="title_trip">Catat Jarak Tempuh</string>
+
+    <string name="label_card_status">STATUS OLI</string>
+    <string name="label_remaining">lagi sampai waktunya ganti oli</string>
+    <string name="label_card_motor">MOTOR SAYA</string>
+    <string name="owner_format">Pemilik: %1$s</string>
+    <string name="motor_empty">Belum ada data motor</string>
+    <string name="owner_empty">Ketuk Pengaturan Motor untuk mengisi</string>
+    <string name="label_card_odometer">ODOMETER</string>
+    <string name="label_total_km">Total jarak yang sudah ditempuh motor</string>
+    <string name="label_card_oil">JADWAL GANTI OLI</string>
+    <string name="label_interval">Ganti oli setiap</string>
+    <string name="label_last_oil">Terakhir ganti oli di</string>
+    <string name="label_next_oil">Ganti oli berikutnya di</string>
+    <string name="not_set">Belum diatur</string>
+    <string name="empty_value">-</string>
+    <string name="status_not_set">Isi Pengaturan Motor terlebih dulu</string>
+    <string name="overdue_km">Terlewat %1$s</string>
+
+    <string name="button_motor_settings">Pengaturan Motor</string>
+    <string name="button_add_trip">Catat Jarak Tempuh</string>
+    <string name="button_oil_change">Sudah Ganti Oli</string>
+    <string name="button_save">Simpan</string>
+
+    <string name="menu_motor_settings">Pengaturan Motor</string>
+
+    <string name="dialog_oil_title">Catat Ganti Oli</string>
+    <string name="dialog_oil_message">Oli sudah diganti pada %1$s? Km terakhir ganti oli akan diatur ke angka ini.</string>
+    <string name="dialog_yes">Ya, Sudah Ganti</string>
+    <string name="dialog_cancel">Batal</string>
+
+    <string name="toast_oil_saved">Ganti oli dicatat pada %1$s</string>
+    <string name="toast_motor_saved">Data motor disimpan</string>
+    <string name="toast_trip_saved">Total menjadi %1$s</string>
+
+    <string name="hint_owner">Nama pemilik</string>
+    <string name="hint_brand">Merek motor (contoh: Honda)</string>
+    <string name="hint_type">Tipe motor (contoh: Vario 125)</string>
+    <string name="hint_interval">Interval ganti oli (contoh: 2000)</string>
+    <string name="label_form_owner">Nama Pemilik</string>
+    <string name="label_form_brand">Merek Motor</string>
+    <string name="label_form_type">Tipe Motor</string>
+    <string name="label_form_interval">Interval Ganti Oli (km)</string>
+
+    <string name="current_total">Total saat ini: %1$s</string>
+    <string name="label_form_trip">Jarak tempuh tambahan (km)</string>
+    <string name="hint_trip">Contoh: 25</string>
+
+    <string name="error_empty">Wajib diisi</string>
+    <string name="error_not_number">Harus berupa angka bulat</string>
+    <string name="error_not_positive">Harus lebih dari 0 km</string>
+</resources>

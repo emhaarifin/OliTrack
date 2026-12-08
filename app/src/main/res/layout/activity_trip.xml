@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                android:id="@+id/text_current_total"
+                style="@style/DetailValue"
+                android:layout_marginBottom="@dimen/card_spacing"
+                android:textSize="@dimen/text_value" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/label_form_trip" />
+
+            <EditText
+                android:id="@+id/edit_trip_km"
+                style="@style/FormInput"
+                android:hint="@string/hint_trip"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="6" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/button_save_trip"
+            style="@style/PrimaryButton"
+            android:text="@string/button_save" />
+    </LinearLayout>
+</ScrollView>

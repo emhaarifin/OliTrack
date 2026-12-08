@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/label_card_status" />
+
+            <TextView
+                android:id="@+id/text_remaining"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_big"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_remaining"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_label" />
+
+            <TextView
+                android:id="@+id/text_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/row_spacing"
+                android:textSize="@dimen/text_value"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/label_card_motor" />
+
+            <TextView
+                android:id="@+id/text_motor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_owner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_label" />
+
+            <Button
+                android:id="@+id/button_motor_settings"
+                style="@style/SecondaryButton"
+                android:text="@string/button_motor_settings" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/label_card_odometer" />
+
+            <TextView
+                android:id="@+id/text_total_km"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_total_km"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_label" />
+
+            <Button
+                android:id="@+id/button_add_trip"
+                style="@style/CardButton"
+                android:text="@string/button_add_trip" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardTitle"
+                android:layout_marginBottom="0dp"
+                android:text="@string/label_card_oil" />
+
+            <LinearLayout style="@style/DetailRow">
+                <TextView
+                    style="@style/DetailLabel"
+                    android:text="@string/label_interval" />
+                <TextView
+                    android:id="@+id/text_interval"
+                    style="@style/DetailValue" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/DetailRow">
+                <TextView
+                    style="@style/DetailLabel"
+                    android:text="@string/label_last_oil" />
+                <TextView
+                    android:id="@+id/text_last_oil"
+                    style="@style/DetailValue" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/DetailRow">
+                <TextView
+                    style="@style/DetailLabel"
+                    android:text="@string/label_next_oil" />
+                <TextView
+                    android:id="@+id/text_next_oil"
+                    style="@style/DetailValue" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/button_oil_change"
+                style="@style/CardButton"
+                android:text="@string/button_oil_change" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
